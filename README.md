@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fake News Detection System
 
 A comprehensive machine learning and deep learning project for classifying news articles as real or fake using Natural Language Processing (NLP) techniques.
@@ -179,3 +180,7 @@ Two example articles are provided:
 - NLTK library contributors
 - scikit-learn documentation
 - TensorFlow/Keras team 
+=======
+# Fake_News_Processing
+This educational project demonstrates preprocessing techniques for fake news detection using Python. It cleans, labels, and prepares real and fake news datasets for NLP and machine learning tasks. The project is strictly for academic learning and research purposes only.
+>>>>>>> b5e454d891f70fec7416ff5b26ec156fa8221f0c
