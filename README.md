@@ -97,25 +97,18 @@ test_article = "Your news article text here..."
 # Models will predict: Real or Fake
 ```
 
-## 📈 Model Performance
+## Model performance
 
-### Logistic Regression
-- **Accuracy**: 97.5%
-- **Precision**: 94.7%
-- **Recall**: 100%
-- **F1-Score**: 97.3%
+Evaluation uses 5-fold cross-validation on 400 articles (200 fake, 200 real). TF-IDF is fit inside a scikit-learn Pipeline, so each fold fits it on training data only.
 
-### Decision Tree
-- **Accuracy**: 100%
-- **Precision**: 100%
-- **Recall**: 100%
-- **F1-Score**: 100%
+| Model | Mean F1 (5-fold) | Std |
+|---|---|---|
+| Logistic Regression | 0.9703 | 0.0202 |
+| Decision Tree | 0.9877 | 0.0077 |
 
-### Neural Network (FNN)
-- **Accuracy**: 97.5%
-- **Precision**: 94.7%
-- **Recall**: 100%
-- **F1-Score**: 97.3%
+The Keras feed-forward network was trained and compared, but has no cross-validated score.
+
+Limitation: 400 articles is a small sample. Scores will differ on larger or different news sources.
 
 ### Cross-Validation Results
 - **Logistic Regression**: Mean F1 = 0.9703 (±0.0202)
